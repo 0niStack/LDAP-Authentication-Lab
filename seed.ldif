@@ -1,0 +1,26 @@
+dn: ou=people,dc=internal,dc=example,dc=com
+objectClass: organizationalUnit
+ou: people
+
+dn: ou=groups,dc=internal,dc=example,dc=com
+objectClass: organizationalUnit
+ou: groups
+
+dn: uid=jing,ou=people,dc=internal,dc=example,dc=com
+objectClass: inetOrgPerson
+uid: jing
+cn: Jing
+sn: Jing
+mail: jing@example.com
+
+dn: uid=demo,ou=people,dc=internal,dc=example,dc=com
+objectClass: inetOrgPerson
+uid: demo
+cn: Demo User
+sn: User
+mail: demo@example.com
+
+dn: cn=devops,ou=groups,dc=internal,dc=example,dc=com
+objectClass: groupOfNames
+cn: devops
+member: uid=jing,ou=people,dc=internal,dc=example,dc=com
